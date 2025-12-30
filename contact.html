@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>شركة الريادة | تواصل معنا</title>
+<link rel="stylesheet" href="Cssproject.css">
+</head>
+<body>
+
+<!-- ===== Header ===== -->
+<header class="main-header">
+    <div class="header-container">
+        <h1>شركة الريادة</h1>
+        <nav>
+            <a href="Mainpage.html">الرئيسية</a>
+            <a href="services.html">الخدمات</a>
+            <a href="about.html">من نحن</a>
+            <a href="contact.html">تواصل معنا</a>
+        </nav>
+    </div>
+</header>
+
+<!-- ===== Hero ===== -->
+<section class="hero">
+    <div class="hero-content">
+        <h2>تواصل معنا</h2>
+        <p>
+            نحن هنا لخدمتك والإجابة على جميع
+            استفساراتك وطلباتك
+        </p>
+    </div>
+</section>
+
+<!-- ================================================= -->
+<!-- نموذج التواصل -->
+<!-- ================================================= -->
+<section class="section">
+    <h2>نموذج التواصل والاستفسار</h2>
+
+    <!-- ✅ تعديل بسيط: id للفورم -->
+    <form id="contactForm">
+        <!-- ✅ إضافة ids للحقول -->
+        <input type="text" id="fullName" placeholder="الاسم الكامل" required>
+        <input type="tel" id="phone" placeholder="رقم الهاتف" required>
+        <input type="email" id="email" placeholder="البريد الإلكتروني (اختياري)">
+        <textarea id="message" placeholder="اكتب رسالتك أو تفاصيل طلبك"></textarea>
+        <button type="submit">إرسال الرسالة</button>
+    </form>
+
+    <!-- ✅ إضافة فقط: صندوق عرض البيانات تحت الفورم -->
+    <div id="contactResult" style="display:none; margin-top:15px; padding:15px; border:1px solid #4CAF50; border-radius:10px; background:#f0fff4;">
+        <h3 style="margin:0 0 10px 0; color:#2e7d32;">✅ تم استلام رسالتك، سيتم التواصل معك قريبًا</h3>
+        <div id="contactDetails"></div>
+    </div>
+</section>
+
+<!-- ================================================= -->
+<!-- معلومات التواصل -->
+<!-- ================================================= -->
+<section class="section gray">
+    <h2>معلومات التواصل</h2>
+
+    <ul>
+        <li>📞 الهاتف: 0914558440</li>
+        <li>📧 البريد الإلكتروني: alreyada@alreyada.com</li>
+        <li>📍 العنوان: الطريق الثقيل – المنطقة الصناعية</li>
+
+        <!-- ✅ رابط موقع الشركة على الخريطة (الرابط الذي أرسلته) -->
+        <li>
+            🗺️ موقع الشركة على الخريطة:
+            <a href="https://www.google.com/maps?q=32.3376389,15.1446111&z=17&output=embed" target="_blank" rel="noopener">
+                اضغط هنا لفتح الموقع
+            </a>
+        </li>
+    </ul>
+
+    <!-- ✅ زر واضح لفتح الخريطة -->
+    <div style="margin-top:12px;">
+        <a href="https://maps.app.goo.gl/6vxxQ1wAEPzqU1sA8?g_st=it" target="_blank" rel="noopener">
+            <button type="button">📍 افتح موقع الشركة على Google Maps</button>
+        </a>
+    </div>
+
+    <!-- ✅ خريطة مدمجة داخل الصفحة -->
+    <div style="margin-top:16px; border-radius:14px; overflow:hidden; border:1px solid rgba(0,0,0,.12);">
+        <iframe
+            title="موقع شركة الريادة"
+            src="https://www.google.com/maps?q=%D8%A7%D9%84%D8%B7%D8%B1%D9%8A%D9%82%20%D8%A7%D9%84%D8%AB%D9%82%D9%8A%D9%84%20%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9%20%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9&output=embed"
+            width="100%"
+            height="320"
+            style="border:0;"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+
+    <p style="margin-top:10px; opacity:.85;">
+        💡 إذا لم تظهر الخريطة داخل الصفحة، يمكنك فتحها مباشرة من الرابط بالأعلى.
+    </p>
+</section>
+
+
+<!-- ================================================= -->
+<!-- ساعات العمل -->
+<!-- ================================================= -->
+<section class="section">
+    <h2>ساعات العمل</h2>
+
+    <table>
+        <tr>
+            <th>اليوم</th>
+            <th>ساعات العمل</th>
+        </tr>
+        <tr>
+            <td>السبت – الخميس</td>
+            <td>7:00 صباحًا – 6:00 مساءً</td>
+        </tr>
+        <tr>
+            <td>الجمعة</td>
+            <td>حسب الطلب / طوارئ</td>
+        </tr>
+    </table>
+</section>
+
+<!-- ================================================= -->
+<!-- لماذا تتواصل معنا -->
+<!-- ================================================= -->
+<section class="section gray">
+    <h2>لماذا تتواصل معنا؟</h2>
+
+    <div class="cards">
+        <div class="card">📞 استجابة سريعة</div>
+        <div class="card">📋 استشارة مجانية</div>
+        <div class="card">🚜 تجهيز فوري للمعدات</div>
+        <div class="card">🤝 تعامل احترافي</div>
+    </div>
+</section>
+
+<!-- ================================================= -->
+<!-- دعوة للتواصل -->
+<!-- ================================================= -->
+<section class="section">
+    <h2>نحن بانتظار تواصلك</h2>
+    <p>
+        لا تتردد في التواصل معنا في أي وقت،
+        فريقنا جاهز لخدمتك وتقديم أفضل الحلول
+        لمشروعك.
+    </p>
+</section>
+<button id="backToTop" type="button" aria-label="الرجوع للأعلى">⬆️ أعلى</button>
+
+<!-- ===== Footer ===== -->
+<footer>
+   <p>   شركة الريادة لتأجير العمال والمعدات</p>
+</footer>
+
+<script src="JSproject.js"></script>
+</body>
+</html>

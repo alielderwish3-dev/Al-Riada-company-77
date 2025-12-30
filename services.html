@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>شركة الريادة | خدماتنا</title>
+<link rel="stylesheet" href="Cssproject.css">
+</head>
+<body>
+
+<!-- ===== Header ===== -->
+<header class="main-header"> 
+    <div class="header-container">
+        <h1>شركة الريادة</h1>
+        <nav>
+            <a href="Mainpage.html">الرئيسية</a>
+            <a href="services.html">الخدمات</a>
+            <a href="about.html">من نحن</a>
+            <a href="contact.html">تواصل معنا</a>
+            <a href="#" id="adminLink">دخول الأدمن</a>
+        </nav>
+    </div>
+</header>
+
+<!-- ✅ نافذة دخول الأدمن -->
+<div id="adminModal" class="admin-modal" style="display:none;">
+  <div class="admin-modal-content">
+    <h3>دخول الأدمن</h3>
+    <p class="muted">الأدمن يستطيع تعديل الأسعار وإضافة خدمات جديدة.</p>
+
+    <input type="text" id="adminUser" placeholder="اسم المستخدم">
+    <input type="password" id="adminPass" placeholder="كلمة المرور">
+
+    <div class="admin-actions">
+      <button type="button" id="adminLoginBtn">دخول</button>
+      <button type="button" id="adminCloseBtn" class="btn-secondary">إغلاق</button>
+    </div>
+
+    <p id="adminMsg" class="admin-msg" style="display:none;"></p>
+  </div>
+</div>
+
+<!-- ✅ شريط وضع الأدمن -->
+<div id="adminBar" class="admin-bar" style="display:none;">
+  <div>
+    <strong>✅ وضع الأدمن مفعل</strong>
+    <span class="muted" style="margin-inline-start:10px;">يمكنك تعديل الصفوف وإضافة خدمات جديدة</span>
+  </div>
+  <button type="button" id="adminLogoutBtn" class="btn-secondary">تسجيل خروج</button>
+</div>
+
+<!-- ===== Hero ===== -->
+<section class="hero">
+    <div class="hero-content">
+        <h2>خدماتنا</h2>
+        <p>
+            نقدم مجموعة متكاملة من خدمات التأجير
+            التي تلبي احتياجات المشاريع المختلفة
+            بكفاءة وجودة عالية.
+        </p>
+    </div>
+</section>
+
+<!-- ===== Service: Labor ===== -->
+<section class="section" id="labor">
+    <h2>👷‍♂️ تأجير العمالة</h2>
+
+    <div class="flex">
+        <div class="text-box">
+            <p>
+                نوفر عمالة مدربة تشمل عمالة عامة وفنيين
+                متخصصين في مختلف المجالات للعمل في
+                المشاريع الإنشائية والصناعية.
+            </p>
+
+            <ul>
+                <li>عمالة عامة</li>
+                <li>فنيي كهرباء وسباكة</li>
+                <li>فنيي لحام وحدادة</li>
+                <li>مشرفين مواقع</li>
+            </ul>
+        </div>
+
+        <div class="image-box">
+            <img src="user.jpg" alt="تأجير العمالة">
+        </div>
+    </div>
+
+    <table id="table-labor">
+        <tr>
+            <th>النوع</th>
+            <th>الخبرة</th>
+            <th>نظام التأجير</th>
+            <th>السعر (د.ل)</th>
+        </tr>
+        <tr>
+            <td>عمالة عامة</td>
+            <td>1 – 3 سنوات</td>
+            <td>يومي / شهري</td>
+            <td><span class="price" data-price-key="labor_general">120</span></td>
+        </tr>
+        <tr>
+            <td>فنيين</td>
+            <td>3 – 5 سنوات</td>
+            <td>شهري</td>
+            <td><span class="price" data-price-key="labor_tech">350</span></td>
+        </tr>
+    </table>
+</section>
+
+<!-- ===== Service: Heavy Equipment ===== -->
+<section class="section gray" id="heavy">
+    <h2>🚜 تأجير الآليات الثقيلة</h2>
+
+    <div class="flex">
+        <div class="text-box">
+            <p>
+                نمتلك أسطولًا متنوعًا من الآليات الثقيلة
+                المجهزة للعمل في مشاريع البنية التحتية
+                والإنشاءات الكبرى.
+            </p>
+
+            <ul>
+                <li>حفارات</li>
+                <li>بلدوزرات</li>
+                <li>رافعات</li>
+                <li>شيولات</li>
+            </ul>
+        </div>
+
+        <div class="image-box">
+            <img src="dd.jpeg" alt="آليات ثقيلة">
+        </div>
+    </div>
+
+    <table id="table-heavy">
+        <tr>
+            <th>الآلية</th>
+            <th>الاستخدام</th>
+            <th>التوفر</th>
+            <th>السعر (د.ل)</th>
+        </tr>
+        <tr>
+            <td>حفارة</td>
+            <td>الحفر والتسوية</td>
+            <td>متوفر</td>
+            <td><span class="price" data-price-key="heavy_excavator">1800</span></td>
+        </tr>
+        <tr>
+            <td>بلدوزر</td>
+            <td>الردم والتمهيد</td>
+            <td>متوفر</td>
+            <td><span class="price" data-price-key="heavy_bulldozer">2000</span></td>
+        </tr>
+        <tr>
+            <td>رافعة</td>
+            <td>رفع الأحمال</td>
+            <td>حسب الطلب</td>
+            <td><span class="price" data-price-key="heavy_crane">2500</span></td>
+        </tr>
+    </table>
+</section>
+
+<!-- ===== Service: Delivery Vehicles ===== -->
+<section class="section" id="delivery">
+    <h2>🚚 سيارات التوصيل</h2>
+
+    <div class="flex">
+        <div class="text-box">
+            <p>
+                نوفر سيارات توصيل بمختلف الأحجام
+                لتناسب الأعمال التجارية والخدمية.
+            </p>
+
+            <ul>
+                <li>فانات</li>
+                <li>شاحنات خفيفة</li>
+                <li>سيارات دباب</li>
+            </ul>
+        </div>
+
+        <div class="image-box">
+            <img src="aa.png" alt="سيارات توصيل">
+        </div>
+    </div>
+
+    <table id="table-delivery">
+        <tr>
+            <th>السيارة</th>
+            <th>الحمولة</th>
+            <th>الاستخدام</th>
+            <th>السعر (د.ل)</th>
+        </tr>
+        <tr>
+            <td>فان</td>
+            <td>1 طن</td>
+            <td>داخل المدن</td>
+            <td><span class="price" data-price-key="delivery_van">450</span></td>
+        </tr>
+        <tr>
+            <td>شاحنة خفيفة</td>
+            <td>3 طن</td>
+            <td>مستودعات</td>
+            <td><span class="price" data-price-key="delivery_truck">250</span></td>
+        </tr>
+    </table>
+</section>
+
+<!-- ===== Service: 4x4 ===== -->
+<section class="section gray" id="fourx4">
+    <h2>🚙 سيارات الدفع الرباعي</h2>
+
+    <div class="flex">
+        <div class="text-box">
+            <p>
+                سيارات قوية مناسبة للمشاريع الميدانية
+                والمناطق الصحراوية والوعرة.
+            </p>
+
+            <ul>
+                <li>تويوتا لاندكروزر</li>
+                <li>نيسان باترول</li>
+                <li>تويوتا هايلوكس</li>
+            </ul>
+        </div>
+
+        <div class="image-box">
+            <img src="ff.jpeg" alt="دفع رباعي">
+        </div>
+    </div>
+
+    <table id="table-fourx4">
+        <tr>
+            <th>السيارة</th>
+            <th>الاستخدام</th>
+            <th>نظام التأجير</th>
+            <th>السعر (د.ل)</th>
+        </tr>
+        <tr>
+            <td>تويوتا لاندكروزر</td>
+            <td>مشاريع ميدانية</td>
+            <td>شهري / حسب المشروع</td>
+            <td><span class="price" data-price-key="fourx4_landcruiser">450</span></td>
+        </tr>
+        <tr>
+            <td>نيسان باترول</td>
+            <td>مناطق وعرة</td>
+            <td>شهري /حسب المشروع</td>
+            <td><span class="price" data-price-key="fourx4_patrol">400</span></td>
+        </tr>
+        <tr>
+            <td>تويوتا هايلوكس</td>
+            <td>مواقع عمل</td>
+            <td>شهري /حسب المشروع</td>
+            <td><span class="price" data-price-key="fourx4_hilux">320</span></td>
+        </tr>
+    </table>
+</section>
+
+<!-- ===== Request Form ===== -->
+<section class="section">
+    <h2>طلب خدمة</h2>
+
+    <form id="serviceForm">
+        <input type="text" id="name" placeholder="اسم العميل" required>
+        <input type="tel" id="phone" placeholder="رقم الهاتف" required>
+
+        <h3>اختر الخدمة</h3>
+
+        <label>
+            <input type="checkbox" class="serviceCheck" onclick="toggleOptions('laborOptions')">
+            تأجير عمالة
+        </label><br>
+
+        <label>
+            <input type="checkbox" class="serviceCheck" onclick="toggleOptions('equipmentOptions')">
+            آليات ثقيلة
+        </label><br>
+
+        <label>
+            <input type="checkbox" class="serviceCheck" onclick="toggleOptions('deliveryOptions')">
+            سيارات توصيل
+        </label><br>
+
+        <label>
+            <input type="checkbox" class="serviceCheck" onclick="toggleOptions('fourOptions')">
+            دفع رباعي
+        </label>
+
+        <div id="laborOptions" style="display:none">
+            <h4>👷‍♂️ العمالة</h4>
+            عمالة عامة:
+            <input type="number" class="qty" min="0" placeholder="العدد"><br>
+            فنيين:
+            <input type="number" class="qty" min="0" placeholder="العدد">
+        </div>
+
+        <div id="equipmentOptions" style="display:none">
+            <h4>🚜 الآليات الثقيلة</h4>
+            حفارة:
+            <input type="number" class="qty" min="0" placeholder="العدد"><br>
+            بلدوزر:
+            <input type="number" class="qty" min="0" placeholder="العدد"><br>
+            رافعة:
+            <input type="number" class="qty" min="0" placeholder="العدد"><br>
+            شيول:
+            <input type="number" class="qty" min="0" placeholder="العدد">
+        </div>
+
+        <div id="deliveryOptions" style="display:none">
+            <h4>🚚 سيارات التوصيل</h4>
+            فان:
+            <input type="number" class="qty" min="0" placeholder="العدد"><br>
+            شاحنة خفيفة:
+            <input type="number" class="qty" min="0" placeholder="العدد"><br>
+            دباب:
+            <input type="number" class="qty" min="0" placeholder="العدد">
+        </div>
+
+        <div id="fourOptions" style="display:none">
+            <h4>🚙 سيارات الدفع الرباعي</h4>
+            لاندكروزر:
+            <input type="number" class="qty" min="0" placeholder="العدد"><br>
+            باترول:
+            <input type="number" class="qty" min="0" placeholder="العدد"><br>
+            هايلوكس:
+            <input type="number" class="qty" min="0" placeholder="العدد">
+        </div>
+
+        <textarea id="details" placeholder="تفاصيل الطلب أو المشروع" ></textarea>
+
+        <button type="submit">إرسال الطلب</button>
+    </form>
+
+    <div id="bookingResult" style="display:none; margin-top:15px; padding:15px; border:1px solid #4CAF50; border-radius:10px; background:#f0fff4;">
+        <h3 style="margin:0 0 10px 0; color:#2e7d32;">✅ تم استلام طلبك، سيتم التواصل معك قريبًا</h3>
+        <div id="bookingDetails"></div>
+    </div>
+
+    <!-- ✅ لوحة الأدمن -->
+    <div id="adminPanel" class="admin-panel" style="display:none;">
+      <h3>لوحة الأدمن</h3>
+      <p class="muted">اضغط على أي صف في أي جدول لتحديده، ثم عدّل البيانات هنا واضغط "تحديث الصف".</p>
+
+      <div class="admin-grid">
+        <div>
+          <label>اختر الجدول:</label>
+          <select id="adminTableSelect">
+            <option value="table-labor">جدول العمالة</option>
+            <option value="table-heavy">جدول الآليات الثقيلة</option>
+            <option value="table-delivery">جدول سيارات التوصيل</option>
+            <option value="table-fourx4">جدول الدفع الرباعي</option>
+          </select>
+        </div>
+
+        <div>
+          <label>الاسم/النوع:</label>
+          <input type="text" id="adminItemName" placeholder="مثال: فني كهرباء / شيول">
+        </div>
+
+        <div>
+          <label>الوصف/الاستخدام:</label>
+          <input type="text" id="adminItemUse" placeholder="مثال: داخل المدن / مشاريع ميدانية">
+        </div>
+
+        <div>
+          <label>النظام/التوفر:</label>
+          <input type="text" id="adminItemPlan" placeholder="مثال: شهري / متوفر / حسب الطلب">
+        </div>
+
+        <div>
+          <label>السعر (د.ل):</label>
+          <input type="number" id="adminItemPrice" min="0" placeholder="مثال: 500">
+        </div>
+      </div>
+
+      <div class="admin-actions" style="margin-top:12px; flex-wrap:wrap;">
+        <button type="button" id="adminAddRowBtn">إضافة خدمة جديدة</button>
+        <button type="button" id="adminUpdateRowBtn">تحديث الصف المحدد</button>
+        <button type="button" id="adminDeleteRowBtn" class="btn-danger">حذف الصف المحدد</button>
+        <button type="button" id="adminResetBtn" class="btn-secondary">إعادة ضبط (مسح الحفظ)</button>
+      </div>
+
+      <p id="adminPanelMsg" class="ok-msg" style="display:none;"></p>
+    </div>
+
+    <button id="backToTop" type="button" aria-label="الرجوع للأعلى">⬆️ أعلى</button>
+</section>
+
+<footer>
+    <p>شركة الريادة لتأجير العمال والمعدات</p>
+</footer>
+
+<script src="JSproject.js"></script>
+</body>
+</html>
